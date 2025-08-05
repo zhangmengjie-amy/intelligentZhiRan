@@ -1,0 +1,48 @@
+<template>
+    <a-layout-footer class="footer">
+        <a-row style="height: 100%;">
+            <a-col :xs="24" :sm="12" :md="12" :lg="12">
+                <a-flex vertical justify="center" style="height: 100%;">
+                    <a-typography-title :level="5"
+                        style="margin: 0;color: #fff; text-align: left;">联系我们</a-typography-title>
+                    <a-typography-title :level="5" style="margin-top: 5px; color: #fff; text-align: left;"><img
+                            width="15px" height="15px" :src="phoneIcon"
+                            style="margin-right: 10px;"></img>400-888-8888</a-typography-title>
+                    <a-typography-paragraph
+                        style="margin-top: 10px; margin-bottom: 0; color: #fff; text-align: left;">地址：北京市朝阳区科技园区</a-typography-paragraph>
+                </a-flex>
+            </a-col>
+            <a-col :xs="24" :sm="12" :md="12" :lg="12">
+                <a-flex align="center" justify="flex-end" style="height: 100%;">
+                    <img :src="qrCode" style="margin-right: 10px;"></img>
+                    <a-flex vertical>
+                        <a-typography-paragraph
+                            style="margin: 0; color: #fff; text-align: left;">扫码关注我们</a-typography-paragraph>
+
+                        <a-typography-paragraph
+                            style="margin: 0; color: #fff; text-align: left;">获取更多资讯</a-typography-paragraph>
+                    </a-flex>
+                </a-flex>
+            </a-col>
+        </a-row>
+        <a-row style="color :#fff; border-top: 1px solid rgba(245, 245, 245, .2); margin-top: 20px" >
+            
+            <a-col :xs="24"><a-typography-paragraph
+                style="margin: 0; margin-top: 20px; color: #fff; text-align: center;">© 2025 智能知然版权所有</a-typography-paragraph></a-col>
+        </a-row>
+    </a-layout-footer>
+</template>
+
+<style lang="less" scoped>
+.footer {
+    text-align: center;
+    background: rgba(17, 24, 39);
+    padding: 25px;
+}
+</style>
+
+<script setup>
+import phoneIcon from '@/assets/images/phone.svg'
+import qrCode from '@/assets/images/qr-code.svg'
+import logo from '@/assets/images/logo.png'
+</script>
