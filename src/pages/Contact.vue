@@ -3,13 +3,13 @@
     <div class="title"><img :src="smile" alt="smile" width="35px" height="35px"> 联系我们</div>
   <div class="content">
     <a-typography-paragraph style="margin: 0; margin-top: 10px" :level="5">
-      地址: 北京市朝阳区科技园区
+      地址: 中国北京市石景山区鲁谷街道银河大街 泰和新天地大厦
     </a-typography-paragraph>
     <a-typography-paragraph style="margin: 0; margin-top: 10px" :level="5">
-      邮政编码: 100020
+      邮政编码: 100040
     </a-typography-paragraph>
     <a-typography-paragraph style="margin: 0; margin-top: 10px" :level="5">
-      电话: 400-888-8888
+      电话: 010-53327888
     </a-typography-paragraph>
   </div>
   </div>
