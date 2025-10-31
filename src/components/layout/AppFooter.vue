@@ -12,8 +12,8 @@
                         style="margin-top: 10px; margin-bottom: 0; color: #fff; text-align: left;">地址：中国北京市石景山区鲁谷街道银河大街 泰和新天地大厦</a-typography-paragraph>
                 </a-flex>
             </a-col>
-            <a-col :xs="24" :sm="12" :md="12" :lg="12">
-                <!-- <a-flex align="center" justify="flex-end" style="height: 100%;">
+            <!-- <a-col :xs="24" :sm="12" :md="12" :lg="12">
+                <a-flex align="center" justify="flex-end" style="height: 100%;">
                     <img :src="qrCode" style="margin-right: 10px;"></img>
                     <a-flex vertical>
                         <a-typography-paragraph
@@ -22,8 +22,8 @@
                         <a-typography-paragraph
                             style="margin: 0; color: #fff; text-align: left;">获取更多资讯</a-typography-paragraph>
                     </a-flex>
-                </a-flex> -->
-            </a-col>
+                </a-flex>
+            </a-col> -->
         </a-row>
         <a-row style="color :#fff; border-top: 1px solid rgba(245, 245, 245, .2); margin-top: 20px" >
             
