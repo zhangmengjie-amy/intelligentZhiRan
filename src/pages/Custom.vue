@@ -1,66 +1,45 @@
 <template>
   <div style="padding: 30px 20px; background-color: rgb(245, 245, 245)">
-    <a-divider dashed
-      ><a-typography-title :level="3" style="margin: 0; color: rgba(42, 162, 91, 1)"
-        >生态大数据平台</a-typography-title
-      ></a-divider
-    >
+    <a-divider dashed><a-typography-title :level="3"
+        style="margin: 0; color: rgba(42, 162, 91, 1)">生态大数据平台</a-typography-title></a-divider>
     <!-- <a-typography-paragraph style="margin: 0; text-align: center;" :level="5" :ellipsis="{ rows: 2 }"
             content="设备型号：HABITAT102">
         </a-typography-paragraph> -->
-    <a-row style="margin-top: 15px; display: flex; flex-wrap: wrap; align-items: stretch">
+    <a-row style="margin-top: 15px; display: flex; flex-wrap: wrap; align-items: stretch" :gutter="[
+      { xs: 0, sm: 20 },  // 水平间距
+      { xs: 20, sm: 0 }   // 垂直间距
+    ]">
       <a-col :xs="24" :sm="12" :lg="12">
-        <a-flex
-          vertical
-          :style="{
-            height: '100%',
-            backgroundColor: '#fff',
-            margin: '0 15px 15px 0',
-            padding: '15px',
-            borderRadius: '15px',
-          }"
-        >
-          <div
-            :style="{
-              minHeight: '500px',
-              backgroundImage: `url(${productDevice})`,
-              backgroundSize: 'contain',
-              backgroundPosition: 'center center',
-              backgroundRepeat: 'no-repeat',
-            }"
-          ></div>
+        <a-flex vertical :style="{
+          height: '100%',
+          backgroundColor: '#fff',
+          padding: '15px',
+          borderRadius: '15px',
+          boxShadow: '0 10px 20px rgba(0, 0, 0, 0.08)',
+        }">
+          <div :style="{
+            minHeight: '500px',
+            backgroundImage: `url(${productDevice})`,
+            backgroundSize: 'contain',
+            backgroundPosition: 'center center',
+            backgroundRepeat: 'no-repeat',
+          }"></div>
         </a-flex>
       </a-col>
       <a-col :xs="24" :sm="12" :lg="12">
-        <a-flex
-          vertical
-          style="background-color: #fff; padding: 30px; border-radius: 15px; height: 100%"
-        >
-          <a-typography-title
-            :level="2"
-            style="
+        <a-flex vertical
+          style="background-color: #fff; padding: 30px; border-radius: 15px; height: 100%;box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08)">
+          <a-typography-title :level="2" style="
               margin: 0;
               padding-bottom: 10px;
               border-bottom: 3px solid rgb(42, 162, 91);
               color: #2c3e50;
-            "
-            align="center"
-            >生态大数据平台</a-typography-title
-          >
-          <a-typography-paragraph
-            style="margin: 0; margin-top: 10px"
-            :level="5"
-            :ellipsis="{ rows: 2 }"
-            content="生态大数据平台是一个综合性的管理系统，由数据层、业务层、应用层及用户层组成。平台旨在整合多源生态数据，包括来自红外相机、影像、声音、环境传感器以及调查队、护林员和公众的观测数据，同时融合土地利用、植被图、卫星影像等基础资源数据。通过业务层实现硬件管理、权限管理和数据挖掘，应用层利用大屏和小程序等方式展示业务数据，用户可通过应用层进行数据管理。管理部门能够通过移动端设备或台式电脑访问平台，获取统计指标和决策支持，最终实现“一张图、一个库、一套数”的目标，提升生态资源监督管理水平，推动多维度、全天候、全覆盖的监管监测工作。"
-          >
+            " align="center">生态大数据平台</a-typography-title>
+          <a-typography-paragraph style="margin: 0; margin-top: 10px" :level="5" :ellipsis="{ rows: 2 }"
+            content="生态大数据平台是一个综合性的管理系统，由数据层、业务层、应用层及用户层组成。平台旨在整合多源生态数据，包括来自红外相机、影像、声音、环境传感器以及调查队、护林员和公众的观测数据，同时融合土地利用、植被图、卫星影像等基础资源数据。通过业务层实现硬件管理、权限管理和数据挖掘，应用层利用大屏和小程序等方式展示业务数据，用户可通过应用层进行数据管理。管理部门能够通过移动端设备或台式电脑访问平台，获取统计指标和决策支持，最终实现“一张图、一个库、一套数”的目标，提升生态资源监督管理水平，推动多维度、全天候、全覆盖的监管监测工作。">
           </a-typography-paragraph>
-          <a-typography-title :level="3" style="margin-top: 40px; color: rgb(42, 162, 91)"
-            >产品功能</a-typography-title
-          >
-          <ul
-            class="product-list"
-            style="line-height: 30px; margin: 0; padding-left: 20px"
-          >
+          <a-typography-title :level="3" style="margin-top: 40px; color: rgb(42, 162, 91)">产品功能</a-typography-title>
+          <ul class="product-list" style="line-height: 30px; margin: 0; padding-left: 20px">
             <li>
               汇聚并统一管理红外相机、传感器、人工观测、卫星影像、土地利用图等多源异构的生态数据，形成标准化的核心数据库。
             </li>

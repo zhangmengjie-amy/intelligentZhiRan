@@ -16,8 +16,8 @@
             -webkit-background-clip: text;
             background-clip: text;
             color: transparent; /* 隐藏原始文字颜色 */ font-size: 56px; top: 50px"></a-typography-title>
-                        <a-typography-paragraph style="color: #fff; font-size: 24px;"
-                            :ellipsis="{ rows: 1 }" :content="(slide.description)"></a-typography-paragraph>
+                        <a-typography-paragraph style="color: #fff; font-size: 24px;" :ellipsis="{ rows: 1 }"
+                            :content="(slide.description)"></a-typography-paragraph>
                         <!-- <a-button type="primary" style="margin-top: 80px;" size="large">立即查看</a-button> -->
                     </div>
                     <img :src="slide.image" class="banner-image">
@@ -62,7 +62,7 @@
             <a-row class="content-section">
                 <a-col :xs="24" :sm="8" :lg="8" v-for="item in productList" :key="item.value">
                     <a-flex align="center" vertical style="padding: 10px;">
-                        <a-card hoverable style="width: 100%;">
+                        <a-card hoverable style="width: 100%;box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08)">
                             <template #cover>
                                 <img :alt="item.value" :src="item.image" />
                             </template>
@@ -73,7 +73,8 @@
                                 <a-typography-paragraph style="margin: 0" :ellipsis="{ rows: 2 }"
                                     :content="(item.description)"></a-typography-paragraph>
                                 <a-typography-paragraph
-                                    style="margin-top: 15px; color: rgba(42, 162, 91, 1); margin-bottom: 0;" @click="handleMore(item.value)">查看更多</a-typography-paragraph>
+                                    style="margin-top: 15px; color: rgba(42, 162, 91, 1); margin-bottom: 0;"
+                                    @click="handleMore(item.value)">查看更多</a-typography-paragraph>
                             </a-flex>
                         </a-card>
                     </a-flex>

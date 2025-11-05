@@ -1,74 +1,49 @@
 <template>
   <div style="padding: 30px 20px; background-color: rgb(245, 245, 245)">
-    <a-divider dashed
-      ><a-typography-title :level="3" style="margin: 0; color: rgba(42, 162, 91, 1)"
-        >动物声纹监测与智能识别设备</a-typography-title
-      ></a-divider
-    >
+    <a-divider dashed><a-typography-title :level="3"
+        style="margin: 0; color: rgba(42, 162, 91, 1)">动物声纹监测与智能识别设备</a-typography-title></a-divider>
     <!-- <a-typography-paragraph style="margin: 0; text-align: center;" :level="5" :ellipsis="{ rows: 2 }"
             content="设备型号：HABITAT102">
         </a-typography-paragraph> -->
-    <a-row style="margin-top: 15px; display: flex; flex-wrap: wrap; align-items: stretch">
+    <a-row style="margin-top: 15px; display: flex; flex-wrap: wrap; align-items: stretch" :gutter="[
+      { xs: 0, sm: 20 },  // 水平间距
+      { xs: 20, sm: 0 }   // 垂直间距
+    ]">
       <a-col :xs="24" :sm="12" :lg="12">
-        <a-flex
-          vertical
-          :style="{
-            height: '100%',
-            backgroundColor: '#fff',
-            margin: '0 15px 15px 0',
-            padding: '15px',
-            borderRadius: '15px',
-          }"
-        >
-          <div
-            :style="{
-              height: '480px',
-              backgroundImage: `url(${voiceDevice1})`,
-              backgroundSize: 'contain',
-              backgroundPosition: 'center center',
-              backgroundRepeat: 'no-repeat',
-            }"
-          ></div>
+        <a-flex vertical :style="{
+          height: '100%',
+          backgroundColor: '#fff',
+          padding: '15px',
+          borderRadius: '15px',
+          boxShadow: '0 10px 20px rgba(0, 0, 0, 0.08)',
+        }">
+          <div :style="{
+            height: '480px',
+            backgroundImage: `url(${voiceDevice1})`,
+            backgroundSize: 'contain',
+            backgroundPosition: 'center center',
+            backgroundRepeat: 'no-repeat',
+          }"></div>
 
-          <a-typography-paragraph
-            style="margin: 0; text-align: center"
-            :level="5"
-            :ellipsis="{ rows: 2 }"
-            content="边缘计算版和非边缘计算版"
-          >
+          <a-typography-paragraph style="margin: 0; text-align: center" :level="5" :ellipsis="{ rows: 2 }"
+            content="边缘计算版和非边缘计算版">
           </a-typography-paragraph>
         </a-flex>
       </a-col>
       <a-col :xs="24" :sm="12" :lg="12">
-        <a-flex
-          vertical
-          style="background-color: #fff; padding: 50px; border-radius: 15px; height: 100%"
-        >
-          <a-typography-title
-            :level="2"
-            style="
+        <a-flex vertical
+          style="background-color: #fff; padding: 50px; border-radius: 15px; height: 100%; box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08)">
+          <a-typography-title :level="2" style="
               margin: 0;
               padding-bottom: 10px;
               border-bottom: 3px solid rgb(42, 162, 91);
               color: #2c3e50;
-            "
-            align="center"
-            >声纹传感器</a-typography-title
-          >
-          <a-typography-paragraph
-            style="margin: 0; margin-top: 10px"
-            :level="5"
-            :ellipsis="{ rows: 2 }"
-            content="适用于鸟类、哺乳动物、两栖动物及鸣虫监测，可调查其分布和活动节律，结合相关模型估计种群密度，安装限制小，应用广泛。带4G/5G/WIFI网络模块，具备同时多路拾音功能，接入边缘设备进行采集，可以调整录音频率和时长。"
-          >
+            " align="center">声纹传感器</a-typography-title>
+          <a-typography-paragraph style="margin: 0; margin-top: 10px" :level="5" :ellipsis="{ rows: 2 }"
+            content="适用于鸟类、哺乳动物、两栖动物及鸣虫监测，可调查其分布和活动节律，结合相关模型估计种群密度，安装限制小，应用广泛。带4G/5G/WIFI网络模块，具备同时多路拾音功能，接入边缘设备进行采集，可以调整录音频率和时长。">
           </a-typography-paragraph>
-          <a-typography-title :level="3" style="margin-top: 40px; color: rgb(42, 162, 91)"
-            >产品特点</a-typography-title
-          >
-          <ul
-            class="product-list"
-            style="line-height: 30px; margin: 0; padding-left: 20px"
-          >
+          <a-typography-title :level="3" style="margin-top: 40px; color: rgb(42, 162, 91)">产品特点</a-typography-title>
+          <ul class="product-list" style="line-height: 30px; margin: 0; padding-left: 20px">
             <li>支持4G/5G/WIFI网络连接，实现远程数据传输</li>
             <li>具备多路同步拾音功能，提高监测效率</li>
             <li>可灵活调整录音频率和时长，满足不同监测需求</li>

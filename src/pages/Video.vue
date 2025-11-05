@@ -1,104 +1,71 @@
 <template>
   <div style="padding: 30px 20px; background-color: rgb(245, 245, 245)">
-    <a-divider dashed
-      ><a-typography-title :level="3" style="margin: 0; color: rgba(42, 162, 91, 1)"
-        >动物视频监测设备</a-typography-title
-      ></a-divider
-    >
+    <a-divider dashed><a-typography-title :level="3"
+        style="margin: 0; color: rgba(42, 162, 91, 1)">动物视频监测设备</a-typography-title></a-divider>
     <!-- <a-typography-paragraph style="margin: 0; text-align: center;" :level="5" :ellipsis="{ rows: 2 }"
             content="设备型号：HABITAT102">
         </a-typography-paragraph> -->
-    <a-row style="margin-top: 15px; display: flex; flex-wrap: wrap; align-items: stretch">
+    <a-row style="margin-top: 15px; display: flex; flex-wrap: wrap; align-items: stretch" :gutter="[
+      { xs: 0, sm: 20 },  // 水平间距
+      { xs: 20, sm: 0 }   // 垂直间距
+    ]">
       <a-col :xs="24" :sm="12" :lg="12">
         <a-flex style="height: 100%">
-          <a-flex
-            vertical
-            :style="{
-              flex: 1,
-              height: '100%',
-              backgroundColor: '#fff',
-              margin: '0 15px 0 0',
-              padding: '15px',
-              borderRadius: '15px',
-            }"
-          >
-            <div
-              :style="{
-                height: '480px',
-                backgroundImage: `url(${lowSpeedDevice})`,
-                backgroundSize: 'cover',
-                backgroundPosition: 'center center',
-                backgroundRepeat: 'no-repeat',
-              }"
-            ></div>
-            <a-typography-paragraph
-              style="margin: 0; text-align: center"
-              :level="5"
-              :ellipsis="{ rows: 2 }"
-              content="低速云台版"
-            >
-            </a-typography-paragraph
-          ></a-flex>
-          <a-flex
-            vertical
-            :style="{
-              flex: 1,
-              height: '100%',
-              backgroundColor: '#fff',
-              margin: '0 15px 0 0',
-              padding: '15px',
-              borderRadius: '15px',
-            }"
-          >
-            <div
-              :style="{
-                height: '480px',
-                backgroundImage: `url(${highSpeedDevice})`,
-                backgroundSize: 'cover',
-                backgroundPosition: 'center center',
-                backgroundRepeat: 'no-repeat',
-              }"
-            ></div>
-            <a-typography-paragraph
-              style="margin: 0; text-align: center"
-              :level="5"
-              :ellipsis="{ rows: 2 }"
-              content="高速云台版"
-            >
-            </a-typography-paragraph
-          ></a-flex>
+          <a-flex vertical :style="{
+            flex: 1,
+            height: '100%',
+            backgroundColor: '#fff',
+            padding: '15px',
+            marginRight: '15px',
+            borderRadius: '15px',
+            boxShadow: '0 10px 20px rgba(0, 0, 0, 0.08)',
+          }">
+            <div :style="{
+              height: '480px',
+              backgroundImage: `url(${lowSpeedDevice})`,
+              backgroundSize: 'cover',
+              backgroundPosition: 'center center',
+              backgroundRepeat: 'no-repeat',
+            }"></div>
+            <a-typography-paragraph style="margin: 0; text-align: center" :level="5" :ellipsis="{ rows: 2 }"
+              content="低速云台版">
+            </a-typography-paragraph>
+          </a-flex>
+          <a-flex vertical :style="{
+            flex: 1,
+            height: '100%',
+            backgroundColor: '#fff',
+            padding: '15px',
+            borderRadius: '15px',
+            boxShadow: '0 10px 20px rgba(0, 0, 0, 0.08)',
+          }">
+            <div :style="{
+              height: '480px',
+              backgroundImage: `url(${highSpeedDevice})`,
+              backgroundSize: 'cover',
+              backgroundPosition: 'center center',
+              backgroundRepeat: 'no-repeat',
+            }"></div>
+            <a-typography-paragraph style="margin: 0; text-align: center" :level="5" :ellipsis="{ rows: 2 }"
+              content="高速云台版">
+            </a-typography-paragraph>
+          </a-flex>
         </a-flex>
       </a-col>
       <a-col :xs="24" :sm="12" :lg="12">
-        <a-flex
-          vertical
-          style="background-color: #fff; padding: 50px; border-radius: 15px; height: 100%"
-        >
-          <a-typography-title
-            :level="2"
-            style="
+        <a-flex vertical
+          style="background-color: #fff; padding: 50px; border-radius: 15px; height: 100%;box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08)">
+          <a-typography-title :level="2" style="
               margin: 0;
               padding-bottom: 10px;
               border-bottom: 3px solid rgb(42, 162, 91);
               color: #2c3e50;
-            "
-            align="center"
-            >视频传感器</a-typography-title
-          >
-          <a-typography-paragraph
-            style="margin: 0; margin-top: 10px"
-            :level="5"
-            :ellipsis="{ rows: 2 }"
-            content="这款视频传感器专为开阔地区生态监测设计，用于监测大型哺乳动物和鸟类，调查其分布和活动节律，并结合模型估测种群密度。它支持360度扫描、录像和拍照，具备变焦功能，可接入生态专网，并提供低速云台和高速云台两种版本，适应不同场景需求。"
-          >
+            " align="center">视频传感器</a-typography-title>
+          <a-typography-paragraph style="margin: 0; margin-top: 10px" :level="5" :ellipsis="{ rows: 2 }"
+            content="这款视频传感器专为开阔地区生态监测设计，用于监测大型哺乳动物和鸟类，调查其分布和活动节律，并结合模型估测种群密度。它支持360度扫描、录像和拍照，具备变焦功能，可接入生态专网，并提供低速云台和高速云台两种版本，适应不同场景需求。">
           </a-typography-paragraph>
-          <a-typography-title :level="3" style="margin-top: 40px; color: rgb(42, 162, 91)"
-            >产品特点</a-typography-title
-          >
-          <ul
-            class="product-list"
-            style="line-height: 30px; margin: 0; padding-left: 20px"
-          >
+          <a-typography-title :level="3" style="margin-top: 40px; color: rgb(42, 162, 91)">产品特点</a-typography-title>
+          <ul class="product-list" style="line-height: 30px; margin: 0; padding-left: 20px">
             <li>
               可监测识别大型水鸟、陆禽300多类，像素（宽）256以上个体识别准确率85%以上。
             </li>
@@ -114,67 +81,45 @@
       </a-col>
     </a-row>
 
-    <a-row style="margin-top: 15px; display: flex; flex-wrap: wrap; align-items: stretch">
+    <a-row style="margin-top: 15px; display: flex; flex-wrap: wrap; align-items: stretch" :gutter="[
+      { xs: 0, sm: 20 },  // 水平间距
+      { xs: 20, sm: 0 }   // 垂直间距
+    ]">
       <a-col :xs="24" :sm="12" :lg="12">
-        <a-flex
-          vertical
-          :style="{
-            height: '100%',
-            backgroundColor: '#fff',
-            margin: '0 15px 15px 0',
-            padding: '15px',
-            borderRadius: '15px',
-          }"
-        >
-          <div
-            :style="{
-              minHeight: '480px',
-              backgroundImage: `url(${redDevice})`,
-              backgroundSize: 'contain',
-              backgroundPosition: 'center center',
-              backgroundRepeat: 'no-repeat',
-            }"
-          ></div>
+        <a-flex vertical :style="{
+          height: '100%',
+          backgroundColor: '#fff',
+          padding: '15px',
+          borderRadius: '15px',
+          boxShadow: '0 10px 20px rgba(0, 0, 0, 0.08)',
+        }">
+          <div :style="{
+            minHeight: '480px',
+            backgroundImage: `url(${redDevice})`,
+            backgroundSize: 'contain',
+            backgroundPosition: 'center center',
+            backgroundRepeat: 'no-repeat',
+          }"></div>
 
-          <a-typography-paragraph
-            style="margin: 0; text-align: center"
-            :level="5"
-            :ellipsis="{ rows: 2 }"
-            content="红外相机"
-          >
+          <a-typography-paragraph style="margin: 0; text-align: center" :level="5" :ellipsis="{ rows: 2 }"
+            content="红外相机">
           </a-typography-paragraph>
         </a-flex>
       </a-col>
       <a-col :xs="24" :sm="12" :lg="12">
-        <a-flex
-          vertical
-          style="background-color: #fff; padding: 50px; border-radius: 15px; height: 100%"
-        >
-          <a-typography-title
-            :level="2"
-            style="
+        <a-flex vertical
+          style="background-color: #fff; padding: 50px; border-radius: 15px; height: 100%;box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08)">
+          <a-typography-title :level="2" style="
               margin: 0;
               padding-bottom: 10px;
               border-bottom: 3px solid rgb(42, 162, 91);
               color: #2c3e50;
-            "
-            align="center"
-            >红外相机</a-typography-title
-          >
-          <a-typography-paragraph
-            style="margin: 0; margin-top: 10px"
-            :level="5"
-            :ellipsis="{ rows: 2 }"
-            content="红外相机专用于监测稀有或隐蔽活动的大中型哺乳动物和鸟类，可调查其分布与活动节律，并结合模型估测种群密度。设备配备4G/5G/WIFI模块，支持红外触发拍照和录像，能接入生态专网实时回传数据，具备智能识别、强耐用性及太阳能供电等功能，适用于野外长期监测。"
-          >
+            " align="center">红外相机</a-typography-title>
+          <a-typography-paragraph style="margin: 0; margin-top: 10px" :level="5" :ellipsis="{ rows: 2 }"
+            content="红外相机专用于监测稀有或隐蔽活动的大中型哺乳动物和鸟类，可调查其分布与活动节律，并结合模型估测种群密度。设备配备4G/5G/WIFI模块，支持红外触发拍照和录像，能接入生态专网实时回传数据，具备智能识别、强耐用性及太阳能供电等功能，适用于野外长期监测。">
           </a-typography-paragraph>
-          <a-typography-title :level="3" style="margin-top: 40px; color: rgb(42, 162, 91)"
-            >产品功能</a-typography-title
-          >
-          <ul
-            class="product-list"
-            style="line-height: 30px; margin: 0; padding-left: 20px"
-          >
+          <a-typography-title :level="3" style="margin-top: 40px; color: rgb(42, 162, 91)">产品功能</a-typography-title>
+          <ul class="product-list" style="line-height: 30px; margin: 0; padding-left: 20px">
             <li>适用于监测稀有或活动隐蔽的大、中型哺乳动物和鸟类。</li>
             <li>可调查其分布和活动节律，结合相关模型估测种群密度。</li>
             <li>带有4G/5G/WIFI模块，具备红外触发拍照和录像功能。</li>
