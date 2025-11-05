@@ -29,9 +29,8 @@
         <a-row style="color :#fff; border-top: 1px solid rgba(245, 245, 245, .2); margin-top: 20px">
 
             <a-col :xs="24"><a-flex align="center" justify="center" style="height: 100%; margin-top: 10px;">
-                    <span style="margin: 0; color: #fff; text-align: center;">© 2025 智能知然版权所有</span>
-                    <img :src="publicInstitution" alt="事业单位" style="height: 20px;"> </img><span
-                        style="margin: 0; color: #fff; text-align: center;">
+                    <span style="margin: 0; color: #fff; text-align: center;">© 2025 智能知然版权所有</span>&nbsp;
+                    <span style="margin: 0; color: #fff; text-align: center;">
                         <a href="https://beian.miit.gov.cn" target="https://beian.miit.gov.cn"
                             style="color: rgb(42, 162, 91)">京ICP备2025149377号</a></span></a-flex> </a-col>
         </a-row>
